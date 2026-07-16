@@ -1,4 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
+import HomeView from '../views/HomeView.vue'
+import AvaliacoesView from '../views/AvaliacoesView.vue'
+import RankingView from '../views/RankingView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -9,12 +12,16 @@ const router = createRouter({
       component: HomeView,
     },
     {
-      path: '/universidadesfiltro',
-      name: 'filtro',
-      component: paginaFiltroList,
+      path: '/avaliacoes',
+      name: 'avaliacoes',
+      component: AvaliacoesView,
+    },
+    {
+      path: '/ranking',
+      name: 'ranking',
+      component: RankingView,
     },
   ],
-  component: () => import('../views/AboutView.vue'),
 })
 
 export default router

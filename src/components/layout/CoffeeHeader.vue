@@ -5,15 +5,13 @@ import { RouterLink } from 'vue-router'
 <template>
   <header>
     <div class="container">
-      <div class="logo">
-        <RouterLink to="/"><img src="#" alt="#" /></RouterLink>
-      </div>
+
 
       <nav>
         <ul>
           <li><RouterLink to="/">Home</RouterLink></li>
-          <li><RouterLink to="#">-------</RouterLink></li>
-          <li><RouterLink to="#">-------</RouterLink></li>
+          <li><RouterLink to="/avaliacoes">Avaliações</RouterLink></li>
+          <li><RouterLink to="/ranking">Ranking</RouterLink></li>
         </ul>
       </nav>
     </div>
