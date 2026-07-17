@@ -5,31 +5,31 @@ export default {
 </script>
 
 <template>
-  <div class="page">
-    <div class="content">
-      <h1 class="code">404</h1>
-      <h2 class="title">Café não encontrado</h2>
+  <div class="paginaErro">
+    <div class="conteudoErro">
+      <h1 class="codigoStatus">404</h1>
+      <h2 class="tituloPrincipal">Café não encontrado</h2>
 
-      <p class="text">
+      <p class="textoDescritivo">
         Parece que você tentou acessar uma página que não existe no
-        <span class="bold">Campeonato Coffee Quality Challenge</span>.
+        <span class="textoDestacado">Campeonato Coffee Quality Challenge</span>.
       </p>
 
-      <div class="box-img">
-        <img src="/src/components/icons/coffee-breaks.png" alt="Coffee" class="img">
+      <div class="containerImagem">
+        <img src="/src/components/icons/coffee-breaks.png" alt="Coffee" class="imagemCafe">
       </div>
 
-      <div class="btns">
-        <a href="/" class="btn btn-brown">Voltar ao Início</a>
-        <a href="/ranking" class="btn btn-white">Ver Ranking</a>
+      <div class="grupoBotoes">
+        <RouterLink to="/" class="botaoAcao botaoMarrom">Voltar ao Início</RouterLink>
+        <RouterLink to="/ranking" class="botaoAcao botaoCinzaClaro">Ver Ranking</RouterLink>
       </div>
     </div>
   </div>
 </template>
 
 <style scoped>
-/* Container principal (fundo escuro e centralização vertical/horizontal) */
-.page {
+
+.paginaErro {
   min-height: 100vh;
   display: flex;
   justify-content: center;
@@ -39,7 +39,7 @@ export default {
   box-sizing: border-box;
 }
 
-.content {
+.conteudoErro {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -48,7 +48,7 @@ export default {
   width: 100%;
 }
 
-.code {
+.codigoStatus {
   font-size: 80px;
   font-weight: 800;
   color: #8C5B35;
@@ -56,84 +56,89 @@ export default {
   margin-bottom: 8px;
 }
 
-.title {
+.tituloPrincipal {
   font-size: 24px;
   font-weight: 700;
   color: #3A3A3A;
   margin-bottom: 20px;
 }
 
-.text {
+.textoDescritivo {
   font-size: 14px;
   color: #666666;
   line-height: 1.6;
   margin-bottom: 24px;
 }
 
-.bold {
+.textoDestacado {
   font-weight: 600;
   color: #888888;
 }
 
-.box-img {
+.containerImagem {
   margin-bottom: 28px;
 }
 
-.img {
+.imagemCafe {
   width: 70px;
   height: auto;
 }
 
-/* Botões */
-.btns {
+.grupoBotoes {
   display: flex;
   gap: 16px;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
 }
 
-.btn {
-  display: inline-block;
-  padding: 12px 24px;
-  font-size: 14px;
+.botaoAcao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 28px;
+  font-size: 15px;
   font-weight: 600;
   text-decoration: none;
-  border-radius: 8px;
-  transition: background-color 0.2s ease, transform 0.1s ease;
+  border-radius: 10px;
+  transition: all 0.2s ease-in-out;
   cursor: pointer;
+  border: none;
+  min-width: 150px;
 }
 
-.btn-brown {
+.botaoMarrom {
   background-color: #8C5B35;
   color: #FFFFFF;
 }
 
-.btn-brown:hover {
+.botaoMarrom:hover {
   background-color: #734928;
+  box-shadow: 0 4px 12px rgba(140, 91, 53, 0.2);
 }
 
-.btn-white {
-  background-color: #FFFFFF;
-  color: #121212;
+.botaoCinzaClaro {
+  background-color: #F1F3F5;
+  color: #212529;
 }
 
-.btn-white:hover {
-  background-color: #E2E2E2;
+.botaoCinzaClaro:hover {
+  background-color: #E2E6EA;
 }
 
-.btn:active {
-  transform: scale(0.98);
+.botaoAcao:active {
+  transform: scale(0.97);
 }
 
-/* Responsividade para telas de celulares pequenos */
 @media (max-width: 480px) {
-  .btns {
+  .grupoBotoes {
     flex-direction: column;
     width: 100%;
     gap: 12px;
   }
 
-  .btn {
+  .botaoAcao {
     width: 100%;
-    text-align: center;
   }
 }
 </style>

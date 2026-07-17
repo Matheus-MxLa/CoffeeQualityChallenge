@@ -3,19 +3,19 @@ import { RouterLink } from 'vue-router'
 </script>
 
 <template>
-  <header class="main-header">
-    <div class="header-container">
-      
-      <div class="logo-area">
-        <img src="/src/components/icons/coffee-breaks.png" alt="Coffee Logo" class="logo-image" />
-        <h1 class="logo-title">Coffee Quality Challenge</h1>
+  <header class="mainHeader">
+    <div class="headerContainer">
+
+      <div class="logoArea">
+        <img src="/src/components/icons/coffee-breaks.png" alt="Coffee Logo" class="logoImage" />
+        <h1 class="logoTitle">Coffee Quality Challenge</h1>
       </div>
 
-      <nav class="nav-menu">
+      <nav class="navMenu">
         <ul>
-          <li><RouterLink to="/" class="nav-link">Home</RouterLink></li>
-          <li><RouterLink to="/avaliacoes" class="nav-link">Avaliações</RouterLink></li>
-          <li><RouterLink to="/ranking" class="nav-link">Ranking</RouterLink></li>
+          <li><RouterLink to="/" class="navLink">Home</RouterLink></li>
+          <li><RouterLink to="/avaliacoes" class="navLink">Avaliações</RouterLink></li>
+          <li><RouterLink to="/ranking" class="navLink">Ranking</RouterLink></li>
         </ul>
       </nav>
 
@@ -25,7 +25,7 @@ import { RouterLink } from 'vue-router'
 
 <style scoped>
 
-.main-header {
+.mainHeader {
   background-color: #ffffff;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
   font-family: 'Inter', sans-serif;
@@ -36,7 +36,7 @@ import { RouterLink } from 'vue-router'
   z-index: 999;
 }
 
-.header-container {
+.headerContainer {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -46,19 +46,19 @@ import { RouterLink } from 'vue-router'
   box-sizing: border-box;
 }
 
-.logo-area {
+.logoArea {
   display: flex;
   align-items: center;
   gap: 16px;
 }
 
-.logo-image {
+.logoImage {
   height: 45px;
   width: auto;
   display: block;
 }
 
-.logo-title {
+.logoTitle {
   font-size: 18px;
   font-weight: 700;
   color: #8c6239;
@@ -67,7 +67,7 @@ import { RouterLink } from 'vue-router'
   line-height: 1;
 }
 
-.nav-menu ul {
+.navMenu ul {
   display: flex;
   align-items: center;
   gap: 28px;
@@ -76,7 +76,7 @@ import { RouterLink } from 'vue-router'
   padding: 0;
 }
 
-.nav-link {
+.navLink {
   color: #5c4d4a;
   font-size: 15px;
   font-weight: 600;
@@ -86,7 +86,7 @@ import { RouterLink } from 'vue-router'
   padding: 4px 0;
 }
 
-.nav-link:hover {
+.navLink:hover {
   color: #331e07;
   transform: translateY(-1px);
 }
@@ -281,8 +281,8 @@ nav ul li {
   font-weight: 500;
 }
 
-.nav-border,
-.login-border {
+.navBorder,
+.loginBorder {
   background-color: #e4c97d;
   padding: 5px 1vw;
   border-radius: 10px;
@@ -290,8 +290,8 @@ nav ul li {
   transition: all 0.2s ease-in-out;
 }
 
-.nav-border:hover,
-.login-border:hover {
+.navBorder:hover,
+.loginBorder:hover {
   cursor: pointer;
   background-color: #e4c369;
   transform: scale(1.05);

@@ -18,6 +18,10 @@ import avaliacoesBase from '@/data/avaliacoes.js'
   :mediaSCA="coffee.mediaSCA"
   :observacoes="coffee.observacoes"
   />
+
+  <section>
+    
+  </section>
 </template>
 
 <style scoped>
