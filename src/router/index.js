@@ -1,7 +1,8 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
-import AvaliacoesView from '../views/AvaliacoesView.vue'
 import RankingView from '../views/RankingView.vue'
+import CoffeeList from '@/components/card/CoffeeList.vue'
+import ErroView from '../views/ErroView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -14,12 +15,17 @@ const router = createRouter({
     {
       path: '/avaliacoes',
       name: 'avaliacoes',
-      component: AvaliacoesView,
+      component: CoffeeList,
     },
     {
       path: '/ranking',
       name: 'ranking',
       component: RankingView,
+    },
+    {
+      path: '/:pathMatch(.*)*',
+      name: 'erro',
+      component: ErroView,
     },
   ],
 })

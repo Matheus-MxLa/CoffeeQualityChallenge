@@ -1,0 +1,21 @@
+<script setup>
+defineProps(['id', 'nomeCafe', 'produtor', 'aroma', 'sabor', 'acidez', 'corpo', 'finalizacao', 'mediaSCA', 'observacoes']);
+</script>
+
+<template>
+    <div>
+    <h2>{{ nomeCafe }}</h2>
+    <p>{{ produtor }}</p>
+    <p>Aroma: {{ aroma }}</p>
+    <p>Sabor: {{ sabor }}</p>
+    <p>Acidez: {{ acidez }}</p>
+    <p>Corpo: {{ corpo }}</p>
+    <p>Finalização: {{ finalizacao }}</p>
+    <p>Média SCA: {{ mediaSCA }}</p>
+    <p>{{ observacoes }}</p>
+  </div>
+</template>
+
+<style scoped>
+
+</style>

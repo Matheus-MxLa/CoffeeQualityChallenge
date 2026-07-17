@@ -3,22 +3,99 @@ import { RouterLink } from 'vue-router'
 </script>
 
 <template>
-  <header>
-    <div class="container">
+  <header class="main-header">
+    <div class="header-container">
+      
+      <div class="logo-area">
+        <img src="/src/components/icons/coffee-breaks.png" alt="Coffee Logo" class="logo-image" />
+        <h1 class="logo-title">Coffee Quality Challenge</h1>
+      </div>
 
-
-      <nav>
+      <nav class="nav-menu">
         <ul>
-          <li><RouterLink to="/">Home</RouterLink></li>
-          <li><RouterLink to="/avaliacoes">Avaliações</RouterLink></li>
-          <li><RouterLink to="/ranking">Ranking</RouterLink></li>
+          <li><RouterLink to="/" class="nav-link">Home</RouterLink></li>
+          <li><RouterLink to="/avaliacoes" class="nav-link">Avaliações</RouterLink></li>
+          <li><RouterLink to="/ranking" class="nav-link">Ranking</RouterLink></li>
         </ul>
       </nav>
+
     </div>
   </header>
 </template>
 
 <style scoped>
+
+.main-header {
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  font-family: 'Inter', sans-serif;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 12px 24px;
+  box-sizing: border-box;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo-image {
+  height: 45px;
+  width: auto;
+  display: block;
+}
+
+.logo-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #8c6239;
+  letter-spacing: 0.5px;
+  margin: 0;
+  line-height: 1;
+}
+
+.nav-menu ul {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  color: #5c4d4a;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease;
+  display: inline-block;
+  padding: 4px 0;
+}
+
+.nav-link:hover {
+  color: #331e07;
+  transform: translateY(-1px);
+}
+
+.router-link-active {
+  color: #331e07;
+  border-bottom: 2px solid #8c6239;
+}
+
 /* === RESET === */
 /* http://meyerweb.com/eric/tools/css/reset/
    v2.0 | 20110126

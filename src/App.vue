@@ -12,4 +12,6 @@ import { RouterView } from 'vue-router'
   <CoffeeFooter />
 </template>
 
-<style scoped></style>
+<style scoped>
+
+</style>
