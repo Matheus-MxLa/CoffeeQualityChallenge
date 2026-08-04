@@ -31,7 +31,7 @@ export default {
 
       <div class="cartaoEstatistica">
         <div class="envoltorioIcone iconeVerde">
-          <i class="iconeEstatistica"></i>
+          <img src="/src/components/icons/trofeu.png" alt="person" class="iconeEstatisticaDois"/>
         </div>
         <div class="informacaoCartao">
           <span class="rotuloCartao">Café com Maior Nota</span>
@@ -42,7 +42,7 @@ export default {
 
       <div class="cartaoEstatistica">
         <div class="envoltorioIcone iconeAzul">
-          <i class="iconeEstatistica"></i>
+          <img src="/src/components/icons/relogio.png" alt="person" class="iconeEstatisticaDois"/>
         </div>
         <div class="informacaoCartao">
           <span class="rotuloCartao">Última Avaliação</span>
@@ -53,9 +53,11 @@ export default {
     </div>
 
     <div class="areaAcao">
-      <button class="botaoPrincipal">
-        <i class="iconeBotao"></i> Ver Avaliações
-      </button>
+      <nav>
+        <ul>
+          <li class="none"><RouterLink to="/avaliacoes" class="botaoPrincipal">Ver Avaliações</RouterLink></li>
+        </ul>
+      </nav>
     </div>
 
     <section class="bannerInformativo">
@@ -134,7 +136,7 @@ export default {
 }
 
 .cartaoEstatistica {
-  background: white;
+  background: #ce2a1e;
   border: 1px solid #eee;
   border-radius: 12px;
   padding: 20px;
@@ -158,6 +160,13 @@ export default {
   height: 60px;
   object-fit: contain;
 }
+
+.iconeEstatisticaDois {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
 .iconeLaranja { background-color: #fff4e6; }
 .iconeVerde { background-color: #f1f5f0; }
 .iconeAzul { background-color: #ebf2f7; }
@@ -190,7 +199,9 @@ export default {
   justify-content: center;
   margin-bottom: 40px;
 }
-
+.none {
+    list-style: none;
+}
 .botaoPrincipal {
   background-color: #5d3a1a;
   color: white;
