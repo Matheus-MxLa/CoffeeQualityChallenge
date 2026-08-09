@@ -3,7 +3,7 @@ defineProps(['id', 'nomeCafe', 'produtor', 'aroma', 'sabor', 'acidez', 'corpo', 
 </script>
 
 <template>
-    <div>
+    <div class="coffee-card">
     <h2>{{ nomeCafe }}</h2>
     <p>{{ produtor }}</p>
     <p>Aroma: {{ aroma }}</p>
@@ -17,5 +17,8 @@ defineProps(['id', 'nomeCafe', 'produtor', 'aroma', 'sabor', 'acidez', 'corpo', 
 </template>
 
 <style scoped>
+.coffee-card {
+  background-color: #ecab6ac5;
+}
 
 </style>
