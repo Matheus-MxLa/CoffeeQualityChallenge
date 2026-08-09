@@ -6,7 +6,7 @@ export default {
 
 <template>
   <div class="about">
-    <h1>Ranking - Coffee Quality Challenge</h1>
+    
   </div>
 </template>
 

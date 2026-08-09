@@ -12,7 +12,7 @@ const router = createRouter({
       name: 'home',
       component: HomeView,
     },
-    {
+    { 
       path: '/avaliacoes',
       name: 'avaliacoes',
       component: CoffeeList,
