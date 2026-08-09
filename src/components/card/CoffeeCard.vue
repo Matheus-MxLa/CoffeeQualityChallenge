@@ -3,15 +3,22 @@ defineProps(['id', 'nomeCafe', 'produtor', 'aroma', 'sabor', 'acidez', 'corpo', 
 </script>
 
 <template>
-  <section class="avaliacoes">
-    <div>
-      <h2>{{ nomeCafe }}</h2>
-      <p>{{ produtor }}</p>
-      <p>Média SCA: {{ mediaSCA }}</p>
-    </div>
-  </section>
+    <div class="coffee-card">
+    <h2>{{ nomeCafe }}</h2>
+    <p>{{ produtor }}</p>
+    <p>Aroma: {{ aroma }}</p>
+    <p>Sabor: {{ sabor }}</p>
+    <p>Acidez: {{ acidez }}</p>
+    <p>Corpo: {{ corpo }}</p>
+    <p>Finalização: {{ finalizacao }}</p>
+    <p>Média SCA: {{ mediaSCA }}</p>
+    <p>{{ observacoes }}</p>
+  </div>
 </template>
 
 <style scoped>
+.coffee-card {
+  background-color: #ecab6ac5;
+}
 
 </style>

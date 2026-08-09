@@ -11,5 +11,9 @@ export default {
 </template>
 
 <style scoped>
-
+.about {
+  padding: 20px;
+  color: red;
+  background-color: #ecab6ac5;
+}
 </style>
