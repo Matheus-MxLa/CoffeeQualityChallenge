@@ -1,9 +1,20 @@
 <script setup>
-defineProps(['id', 'nomeCafe', 'produtor', 'aroma', 'sabor', 'acidez', 'corpo', 'finalizacao', 'mediaSCA', 'observacoes']);
+defineProps([
+  'id',
+  'nomeCafe',
+  'produtor',
+  'aroma',
+  'sabor',
+  'acidez',
+  'corpo',
+  'finalizacao',
+  'mediaSCA',
+  'observacoes',
+])
 </script>
 
 <template>
-    <div class="coffee-card">
+  <div class="coffee-card">
     <h2>{{ nomeCafe }}</h2>
     <p>{{ produtor }}</p>
     <p>Aroma: {{ aroma }}</p>
@@ -18,7 +29,10 @@ defineProps(['id', 'nomeCafe', 'produtor', 'aroma', 'sabor', 'acidez', 'corpo', 
 
 <style scoped>
 .coffee-card {
-  background-color: #ecab6ac5;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+  background-color: #f9f9f9;
 }
-
 </style>

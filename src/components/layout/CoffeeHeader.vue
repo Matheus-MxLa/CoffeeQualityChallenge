@@ -26,7 +26,7 @@ import { RouterLink } from 'vue-router'
 <style scoped>
 
 .mainHeader {
-  background-color: #ffffff;
+  background-color: #88521c;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
   font-family: 'Inter', sans-serif;
   width: 100%;
@@ -61,7 +61,7 @@ import { RouterLink } from 'vue-router'
 .logoTitle {
   font-size: 18px;
   font-weight: 700;
-  color: #8c6239;
+  color: #fcfcfc;
   letter-spacing: 0.5px;
   margin: 0;
   line-height: 1;
@@ -77,7 +77,7 @@ import { RouterLink } from 'vue-router'
 }
 
 .navLink {
-  color: #5c4d4a;
+  color: #fffefe;
   font-size: 15px;
   font-weight: 600;
   text-decoration: none;
@@ -87,20 +87,14 @@ import { RouterLink } from 'vue-router'
 }
 
 .navLink:hover {
-  color: #331e07;
+  color: #080400;
   transform: translateY(-1px);
 }
 
 .router-link-active {
-  color: #331e07;
+  color: #030200;
   border-bottom: 2px solid #8c6239;
 }
-
-/* === RESET === */
-/* http://meyerweb.com/eric/tools/css/reset/
-   v2.0 | 20110126
-   License: none (public domain)
-*/
 
 html,
 body,
